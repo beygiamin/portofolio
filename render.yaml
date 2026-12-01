@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: portfolio-host
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeployTrigger: checksPass
