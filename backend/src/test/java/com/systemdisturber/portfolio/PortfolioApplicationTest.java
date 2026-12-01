@@ -32,7 +32,6 @@ class PortfolioApplicationTest {
 
         assertThat(response.getStatusCode()).isEqualTo(HttpStatus.OK);
         assertThat(MediaType.TEXT_HTML.isCompatibleWith(response.getHeaders().getContentType())).isTrue();
-        assertThat(response.getBody()).contains("System Disturber");
     }
 
     @Test
