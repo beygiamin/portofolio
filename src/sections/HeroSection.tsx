@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react'
+import { Trans, useTranslation } from 'react-i18next'
 import profileImage from '../../assets/screen.png'
 import { HeadphonesArt, PixelCat, PixelGear } from '../components/PixelArt'
 import { SocialLinks } from '../components/SocialLinks'
@@ -8,15 +9,10 @@ interface HeroSectionProps {
   play: (effect: SoundEffect) => void
 }
 
-const catQuotes = [
-  'Compiling... do not disturb!',
-  '404: sleep not found',
-  'Rust > everything?',
-  'It works on my machine!',
-  'git push --force? never.',
-]
-
 export function HeroSection({ play }: HeroSectionProps) {
+  const { i18n, t } = useTranslation('portfolio')
+  const catQuotes = t('hero.quotes', { returnObjects: true })
+  const isPersian = i18n.resolvedLanguage === 'fa'
   const [quoteIndex, setQuoteIndex] = useState(-1)
   const [turbo, setTurbo] = useState(false)
   const [waves, setWaves] = useState(false)
@@ -47,7 +43,7 @@ export function HeroSection({ play }: HeroSectionProps) {
   }
 
   return (
-    <section aria-label="Introduction" className="hero-panel" id="top">
+    <section aria-label={t('hero.introduction')} className="hero-panel" id="top">
       <div aria-hidden="true" className="hero-cross hero-cross-one">+</div>
       <div aria-hidden="true" className="hero-cross hero-cross-two">✦</div>
 
@@ -55,7 +51,7 @@ export function HeroSection({ play }: HeroSectionProps) {
         <div className="hero-avatar animate-float">
           <div className="avatar-art"><img alt="" src={profileImage} /></div>
           <span aria-hidden="true" className="avatar-heart">
-            <button aria-label="Celebrate a 1-UP" onClick={triggerHeart} type="button">♥</button>
+            <button aria-label={t('hero.celebrate')} onClick={triggerHeart} type="button">♥</button>
           </span>
           {heartBurst && (
             <span aria-hidden="true" className="heart-particles">
@@ -65,42 +61,56 @@ export function HeroSection({ play }: HeroSectionProps) {
         </div>
 
         <button
-          aria-label="Show a developer quote from the pixel cat"
+          aria-label={t('hero.developerQuote')}
           className="pixel-cat animate-cat"
           onClick={triggerCat}
-          title="Click for a dev quote"
+          title={t('hero.developerQuoteTitle')}
           type="button"
         >
           {quoteIndex >= 0 && <span className="cat-speech">{catQuotes[quoteIndex]}</span>}
           <PixelCat />
         </button>
 
-        <div className="hero-wordmark" aria-label="Portfolio">
-          <div className="hero-word hero-word-top">
-            <span>P</span>
+        <div className={`hero-wordmark ${isPersian ? 'hero-wordmark-localized' : ''}`} aria-label={t('hero.portfolio')}>
+          {isPersian ? (
             <button
-              aria-label="Spin the backend core"
+              aria-label={t('hero.spinCore')}
               className={`gear-button ${turbo ? 'gear-turbo' : ''}`}
               onClick={triggerTurbo}
-              title="Click for turbo spin"
+              title={t('hero.turboTitle')}
               type="button"
             >
               <PixelGear className="pixel-gear" />
             </button>
-            <span>RT</span>
-          </div>
-          <div className="hero-word hero-word-bottom">FOLIO</div>
+          ) : (
+            <div className="hero-word hero-word-top">
+              <span>P</span>
+              <button
+                aria-label={t('hero.spinCore')}
+                className={`gear-button ${turbo ? 'gear-turbo' : ''}`}
+                onClick={triggerTurbo}
+                title={t('hero.turboTitle')}
+                type="button"
+              >
+                <PixelGear className="pixel-gear" />
+              </button>
+              <span>RT</span>
+            </div>
+          )}
+          {isPersian
+            ? <div className="hero-word hero-word-bottom localized-wordmark">{t('hero.wordmark')}</div>
+            : <div className="hero-word hero-word-bottom">FOLIO</div>}
         </div>
 
         <button
-          aria-label={waves ? 'Turn off the lo-fi pulse' : 'Turn on the lo-fi pulse'}
+          aria-label={waves ? t('hero.turnPulseOff') : t('hero.turnPulseOn')}
           aria-pressed={waves}
           className={`headphones ${waves ? 'headphones-active' : ''}`}
           onClick={() => {
             setWaves((active) => !active)
             play('click')
           }}
-          title="Toggle lo-fi pulse"
+          title={t('hero.pulseTitle')}
           type="button"
         >
           <HeadphonesArt />
@@ -109,15 +119,14 @@ export function HeroSection({ play }: HeroSectionProps) {
         <aside className="sticky-note">
           <span aria-hidden="true" className="sticky-clip">▰</span>
           <p>
-            Architecting resilient backend systems in <strong>C# .NET</strong>, Java &amp; Rust,
-            married with snappy modern React &amp; Angular interfaces.
+            <Trans i18nKey="hero.stickyNote" ns="portfolio" components={{ strong: <strong /> }} />
           </p>
         </aside>
       </div>
 
       <div className="hero-actions">
         <a className="tactile-button button-paper" href="#about" onClick={() => play('power-up')}>
-          <span>Enter my world</span>
+          <span>{t('hero.enterWorld')}</span>
           <span aria-hidden="true">↓</span>
         </a>
         <SocialLinks compact />

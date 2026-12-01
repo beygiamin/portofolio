@@ -1,32 +1,42 @@
 import { SocialLinks } from '../components/SocialLinks'
 import { contactEmail } from '../data/portfolio'
+import { useTranslation } from 'react-i18next'
 
 interface ContactSectionProps {
   onCelebrate: () => void
 }
 
 export function ContactSection({ onCelebrate }: ContactSectionProps) {
-  const year = new Date().getFullYear()
+  const { i18n, t } = useTranslation('portfolio')
+  const { t: tc } = useTranslation('common')
+  const year = new Intl.DateTimeFormat(i18n.resolvedLanguage ?? 'en', {
+    year: 'numeric',
+    calendar: 'gregory',
+  }).format(new Date())
 
   return (
     <footer className="section-panel contact-panel" id="contact">
-      <div className="contact-kicker">05 // INITIATE_HANDSHAKE</div>
-      <h2>LET&apos;S WORK TOGETHER</h2>
-      <p>
-        Got a challenging backend architecture problem, a full-stack product idea, or want to geek
-        out over Rust and cinema? Drop me a message.
-      </p>
+      <div className="contact-kicker">{t('contact.kicker')}</div>
+      <h2>{t('contact.title')}</h2>
+      <p>{t('contact.description')}</p>
       <SocialLinks />
       <div className="contact-footer">
-        <span>© {year} MY PORTFOLIO. Built with pixels &amp; coffee.</span>
+        <span>{t('contact.copyright', { year })}</span>
         <span className="easter-egg-hint">
-          <span>Press ↑↑↓↓←→←→BA</span>
-          <button aria-label="Play the secret fanfare" onClick={onCelebrate} title="Secret fanfare" type="button">
+          <span>{t('contact.konamiHint')}</span>
+          <button
+            aria-label={t('contact.secretFanfare')}
+            onClick={onCelebrate}
+            title={t('contact.secretFanfare')}
+            type="button"
+          >
             ★
           </button>
         </span>
       </div>
-      <a className="sr-only" href={`mailto:${contactEmail}`}>Email {contactEmail}</a>
+      <a className="sr-only" href={`mailto:${contactEmail}`}>
+        {tc('accessibility.email', { email: contactEmail })}
+      </a>
     </footer>
   )
 }

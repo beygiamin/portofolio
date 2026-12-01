@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next'
 import { contactEmail, socialLinks } from '../data/portfolio'
 
 const socialIconPaths: Record<(typeof socialLinks)[number]['tone'], string> = {
@@ -16,11 +17,13 @@ interface SocialLinksProps {
 }
 
 export function SocialLinks({ compact = false }: SocialLinksProps) {
+  const { t } = useTranslation()
+
   return (
     <div className="flex flex-wrap items-center justify-center gap-2">
       <a className="tactile-button button-primary" href={`mailto:${contactEmail}`}>
         <span aria-hidden="true">✉</span>
-        <span>Send good ideas</span>
+        <span>{t('actions.sendIdeas')}</span>
       </a>
       {socialLinks.map((link) => (
         <a

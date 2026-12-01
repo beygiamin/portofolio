@@ -1,13 +1,15 @@
+import { useTranslation } from 'react-i18next'
+import { LanguageSwitcher } from './LanguageSwitcher'
 import type { SoundEffect } from '../hooks/useAudio'
 import type { Theme } from '../hooks/useTheme'
 
 const navigation = [
-  { id: 'about', label: '01. ABOUT' },
-  { id: 'career', label: '02. CAREER' },
-  { id: 'arsenal', label: '03. ARSENAL' },
-  { id: 'work', label: '04. WORK' },
-  { id: 'contact', label: '05. CONTACT' },
-]
+  { id: 'about', label: 'navigation.about' },
+  { id: 'career', label: 'navigation.career' },
+  { id: 'arsenal', label: 'navigation.arsenal' },
+  { id: 'work', label: 'navigation.work' },
+  { id: 'contact', label: 'navigation.contact' },
+] as const
 
 interface SiteHeaderProps {
   activeSection: string
@@ -26,14 +28,17 @@ export function SiteHeader({
   onSoundToggle,
   play,
 }: SiteHeaderProps) {
+  const { t: tc } = useTranslation('common')
+  const { t } = useTranslation('portfolio')
+
   return (
     <header className="site-header">
-      <a aria-label="System Disturber home" className="brand" href="#top">
+      <a aria-label={tc('accessibility.home')} className="brand" href="#top">
         <span aria-hidden="true" className="brand-cube">◈</span>
-        <span>MY PORTFOLIO</span>
+        <span>{tc('brand.portfolio')}</span>
       </a>
 
-      <nav aria-label="Main navigation" className="site-nav">
+      <nav aria-label={tc('accessibility.navigation')} className="site-nav">
         {navigation.map((item) => (
           <a
             aria-current={activeSection === item.id ? 'location' : undefined}
@@ -42,34 +47,35 @@ export function SiteHeader({
             key={item.id}
             onMouseEnter={() => play('hover')}
           >
-            {item.label}
+            {t(item.label)}
           </a>
         ))}
       </nav>
 
       <div className="header-controls">
-        <div aria-label="Core technologies" className="header-tech">
+        <LanguageSwitcher />
+        <div aria-label={tc('accessibility.coreTechnologies')} className="header-tech">
           <span>.NET</span>
           <span>Java</span>
           <span>Rust</span>
           <span>React</span>
         </div>
         <button
-          aria-label={soundEnabled ? 'Turn sound effects off' : 'Turn sound effects on'}
+          aria-label={soundEnabled ? tc('accessibility.turnSoundOff') : tc('accessibility.turnSoundOn')}
           aria-pressed={soundEnabled}
           className="utility-button"
           onClick={onSoundToggle}
-          title="Toggle sound effects"
+          title={tc('accessibility.toggleSound')}
           type="button"
         >
           <span aria-hidden="true">{soundEnabled ? '♫' : '♪'}</span>
-          <span className="utility-label">{soundEnabled ? 'SFX ON' : 'SFX OFF'}</span>
+          <span className="utility-label">{soundEnabled ? tc('sound.on') : tc('sound.off')}</span>
         </button>
         <button
-          aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+          aria-label={theme === 'dark' ? tc('accessibility.switchToLight') : tc('accessibility.switchToDark')}
           className="utility-button theme-button"
           onClick={onThemeToggle}
-          title="Toggle color theme"
+          title={tc('accessibility.toggleTheme')}
           type="button"
         >
           <span aria-hidden="true">{theme === 'dark' ? '☼' : '☾'}</span>

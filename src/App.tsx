@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { SiteHeader } from './components/SiteHeader'
 import { useAudio } from './hooks/useAudio'
 import { useKonamiCode } from './hooks/useKonamiCode'
@@ -13,18 +14,25 @@ import { WorkSection } from './sections/WorkSection'
 interface ConfettiPiece {
   id: number
   color: string
-  left: number
+  offset: number
   delay: number
 }
 
 const confettiColors = ['#3b82f6', '#facc15', '#fb7185', '#22c55e', '#f1f5f9']
 
 function App() {
+  const { i18n, t } = useTranslation('portfolio')
   const audio = useAudio()
   const { theme, toggle: toggleTheme } = useTheme()
   const [activeSection, setActiveSection] = useState('about')
   const [confetti, setConfetti] = useState<ConfettiPiece[]>([])
   const confettiTimer = useRef<number | undefined>(undefined)
+
+  useEffect(() => {
+    document.title = t('metadata.title')
+    const description = document.querySelector<HTMLMetaElement>('meta[name="description"]')
+    if (description) description.content = t('metadata.description')
+  }, [i18n.resolvedLanguage, t])
 
   const celebrate = useCallback(() => {
     audio.play('fanfare')
@@ -32,7 +40,7 @@ function App() {
       Array.from({ length: 42 }, (_, index) => ({
         id: index,
         color: confettiColors[index % confettiColors.length],
-        left: Math.random() * 100,
+        offset: Math.random() * 100,
         delay: Math.random() * 0.8,
       })),
     )
@@ -93,7 +101,11 @@ function App() {
             <span
               className="confetti-piece"
               key={piece.id}
-              style={{ backgroundColor: piece.color, left: `${piece.left}%`, animationDelay: `${piece.delay}s` }}
+              style={{
+                backgroundColor: piece.color,
+                insetInlineStart: `${piece.offset}%`,
+                animationDelay: `${piece.delay}s`,
+              }}
             />
           ))}
         </div>

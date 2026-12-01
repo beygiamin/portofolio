@@ -9,7 +9,7 @@ export function SectionHeading({ number, title, file, status }: SectionHeadingPr
   return (
     <div className="mb-8 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
       <h2 className="font-pixel text-lg font-bold tracking-wide text-ink sm:text-xl">
-        <span className="mr-2 text-blue">{number} //</span>
+        <span className="me-2 text-blue">{number} //</span>
         {title}
       </h2>
       <span

@@ -21,37 +21,28 @@ export interface Technology {
 }
 
 export interface Experience {
+  id: 'sepidz' | 'iraniExpert'
   company: string
-  position: string
-  status: string
-  period: string
-  description: string
   technologies: string[]
 }
 
 export interface TechnologyGroup {
-  name: string
+  id: 'backend' | 'frontend' | 'databases'
   icon: string
   tone: 'blue' | 'pink' | 'green'
   technologies: Technology[]
 }
 
 export interface Project {
-  number: string
-  name: string
-  description: string
+  id: 'vidly' | 'loomi'
   stack: string[]
   repository: string
 }
 
 export const experiences: Experience[] = [
   {
+    id: 'sepidz',
     company: 'Sepidz',
-    position: 'Software Developer / Web Developer',
-    status: 'CURRENT',
-    period: 'JUN 2024–PRESENT',
-    description:
-      'Develops Sepidz and Sima accounting products, REST APIs, and scalable systems with SQL Server optimization, legacy refactoring, Clean Architecture, and DDD.',
     technologies: [
       'React',
       'Next.js',
@@ -66,19 +57,15 @@ export const experiences: Experience[] = [
     ],
   },
   {
+    id: 'iraniExpert',
     company: 'IraniExpert',
-    position: 'Front-End Developer',
-    status: 'PREVIOUS',
-    period: 'DEC 2021–MAY 2024',
-    description:
-      'Built websites, user panels, dashboards, and supporting APIs for financial and Forex products using modern frontend frameworks and SSG/SSR.',
     technologies: ['Angular', '.NET', 'TypeScript', 'RxJS', 'SSG / SSR', 'Node.js', 'Express'],
   },
 ]
 
 export const technologyGroups: TechnologyGroup[] = [
   {
-    name: 'Backend & Systems',
+    id: 'backend',
     icon: dotnetIcon,
     tone: 'blue',
     technologies: [
@@ -94,7 +81,7 @@ export const technologyGroups: TechnologyGroup[] = [
     ],
   },
   {
-    name: 'Frontend',
+    id: 'frontend',
     icon: reactIcon,
     tone: 'pink',
     technologies: [
@@ -107,7 +94,7 @@ export const technologyGroups: TechnologyGroup[] = [
     ],
   },
   {
-    name: 'Databases',
+    id: 'databases',
     icon: mongodbIcon,
     tone: 'green',
     technologies: [
@@ -119,18 +106,12 @@ export const technologyGroups: TechnologyGroup[] = [
 
 export const projects: Project[] = [
   {
-    number: 'PROJECT_01',
-    name: 'Vidly Practice API',
-    description:
-      'REST API for a movie-rental application, using DDD to separate business rules and Jest with TDD for reliable endpoints.',
+    id: 'vidly',
     stack: ['Node.js', 'Express', 'MongoDB', 'Pug', 'Joi', 'Jest', 'TDD', 'DDD'],
     repository: 'https://github.com/beygiamin/vidly-practice-api',
   },
   {
-    number: 'PROJECT_02',
-    name: 'Loomi',
-    description:
-      'Desktop movie-library app in development. Its shell and frontend are in place; local scanning and metadata integration are planned.',
+    id: 'loomi',
     stack: ['React', 'Rust', 'Tauri', 'Vite'],
     repository: 'https://github.com/beygiamin/Loomi',
   },

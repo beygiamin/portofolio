@@ -1,16 +1,19 @@
 import { SectionHeading } from '../components/SectionHeading'
 import { technologyGroups } from '../data/portfolio'
+import { useTranslation } from 'react-i18next'
 
 export function ArsenalSection() {
+  const { t } = useTranslation('portfolio')
+
   return (
     <section className="section-panel" id="arsenal">
-      <SectionHeading number="03" title="ARSENAL" file="TECH_STACK_MATRIX" />
+      <SectionHeading number="03" title={t('arsenal.title')} file={t('arsenal.file')} />
       <div className="arsenal-groups">
         {technologyGroups.map((group) => (
-          <div className="arsenal-group" key={group.name}>
+          <div className="arsenal-group" key={group.id}>
             <h3 className={`arsenal-title tone-${group.tone}`}>
               <img alt="" aria-hidden="true" className="arsenal-icon" src={group.icon} />
-              {group.name}
+              {t(`arsenal.groups.${group.id}`)}
             </h3>
             <ul className="technology-grid">
               {group.technologies.map((technology) => (
