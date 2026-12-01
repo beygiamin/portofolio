@@ -1,112 +1,112 @@
 {
-  "metadata": {
-    "title": "System Disturber™ — Senior Software Engineer",
-    "description": "A senior software engineer building resilient backend systems and thoughtful interfaces."
-  },
-  "navigation": {
-    "about": "01. ABOUT",
-    "career": "02. CAREER",
-    "arsenal": "03. ARSENAL",
-    "work": "04. WORK",
-    "contact": "05. CONTACT"
-  },
-  "hero": {
-    "introduction": "Introduction",
-    "portfolio": "Portfolio",
-    "wordmark": "PORTFOLIO",
-    "celebrate": "Celebrate a 1-UP",
-    "developerQuote": "Show a developer quote from the pixel cat",
-    "developerQuoteTitle": "Click for a dev quote",
-    "quotes": [
-      "Compiling... do not disturb!",
-      "404: sleep not found",
-      "Rust > everything?",
-      "It works on my machine!",
-      "git push --force? never."
-    ],
-    "spinCore": "Spin the backend core",
-    "turboTitle": "Click for turbo spin",
-    "turnPulseOff": "Turn off the lo-fi pulse",
-    "turnPulseOn": "Turn on the lo-fi pulse",
-    "pulseTitle": "Toggle lo-fi pulse",
-    "stickyNote": "Architecting resilient backend systems in <strong>C# .NET</strong>, Java & Rust, married with snappy modern React & Angular interfaces.",
-    "enterWorld": "Enter my world"
-  },
-  "about": {
-    "title": "ABOUT_ME.TXT",
-    "file": "ABOUT_ME.TXT",
-    "status": "STATUS: ONLINE",
-    "level": "LVL 99 ENGINEER",
-    "ready": "READY",
-    "identity": "Professional System Disturber™",
-    "role": "Senior Software Developer",
-    "biography": "I'm a backend-heavy full-stack engineer who loves turning complex business logic into clean, resilient, and ridiculously fast software. Whether I'm designing distributed services in <strong>C# .NET</strong>, <strong>Java (Spring Boot)</strong>, or <strong>Rust</strong>, or crafting snappy interfaces with <strong>Angular</strong> and <strong>React</strong>, I care deeply about architecture that scales without losing its soul.",
-    "metrics": {
-      "primaryFocus": {
-        "label": "PRIMARY_FOCUS",
-        "value": "Backend & Systems"
-      },
-      "frontendCraft": {
-        "label": "FRONTEND_CRAFT",
-        "value": "Angular / React"
-      },
-      "coffee": {
-        "label": "COFFEE_INTAKE",
-        "value": "∞ Cups / Day"
-      }
-    }
-  },
-  "career": {
-    "title": "CAREER_LOG",
-    "file": "EXPERIENCE.JSON",
-    "current": "CURRENT",
-    "previous": "PREVIOUS",
-    "experiences": {
-      "sepidz": {
-        "position": "Software Developer / Web Developer",
-        "period": "JUN 2024–PRESENT",
-        "description": "Develops Sepidz and Sima accounting products, REST APIs, and scalable systems with SQL Server optimization, legacy refactoring, Clean Architecture, and DDD."
-      },
-      "iraniExpert": {
-        "position": "Front-End Developer",
-        "period": "DEC 2021–MAY 2024",
-        "description": "Built websites, user panels, dashboards, and supporting APIs for financial and Forex products using modern frontend frameworks and SSG/SSR."
-      }
-    }
-  },
-  "arsenal": {
-    "title": "ARSENAL",
-    "file": "TECH_STACK_MATRIX",
-    "groups": {
-      "backend": "Backend & Systems",
-      "frontend": "Frontend",
-      "databases": "Databases"
-    }
-  },
-  "work": {
-    "title": "SELECTED_WORK",
-    "file": "CASE_STUDIES",
-    "sourceCode": "Source code for {{project}} on GitHub",
-    "github": "GitHub",
-    "projects": {
-      "vidly": {
-        "number": "PROJECT_01",
-        "name": "Vidly Practice API",
-        "description": "REST API for a movie-rental application, using DDD to separate business rules and Jest with TDD for reliable endpoints."
-      },
-      "loomi": {
-        "number": "PROJECT_02",
-        "name": "Loomi",
-        "description": "Desktop movie-library app in development. Its shell and frontend are in place; local scanning and metadata integration are planned."
-      }
-    }
-  },
-  "contact": {
-    "kicker": "05 // INITIATE_HANDSHAKE",
-    "title": "LET'S WORK TOGETHER",
-    "description": "Got a challenging backend architecture problem, a full-stack product idea, or want to geek out over Rust and cinema? Drop me a message.",
-    "copyright": "© {{year}} MY PORTFOLIO. Built with pixels & coffee.",
-    "konamiHint": "Press ↑↑↓↓←→←→BA",
-    "secretFanfare": "Play the secret fanfare"
-  }
+     "metadata": {
+          "title": "Amin Beygi — Senior Software Engineer",
+          "description": "A senior software engineer building resilient backend systems and thoughtful interfaces."
+     },
+     "navigation": {
+          "about": "01. ABOUT",
+          "career": "02. CAREER",
+          "arsenal": "03. ARSENAL",
+          "work": "04. WORK",
+          "contact": "05. CONTACT"
+     },
+     "hero": {
+          "introduction": "Introduction",
+          "portfolio": "Portfolio",
+          "wordmark": "PORTFOLIO",
+          "celebrate": "Celebrate a 1-UP",
+          "developerQuote": "Show a developer quote from the pixel cat",
+          "developerQuoteTitle": "Click for a dev quote",
+          "quotes": [
+               "Compiling... do not disturb!",
+               "404: sleep not found",
+               "Rust > everything?",
+               "It works on my machine!",
+               "git push --force? never."
+          ],
+          "spinCore": "Spin the backend core",
+          "turboTitle": "Click for turbo spin",
+          "turnPulseOff": "Turn off the lo-fi pulse",
+          "turnPulseOn": "Turn on the lo-fi pulse",
+          "pulseTitle": "Toggle lo-fi pulse",
+          "stickyNote": "Architecting resilient backend systems in <strong>C# .NET</strong>, Java & Rust, married with snappy modern React & Angular interfaces.",
+          "enterWorld": "Enter my world"
+     },
+     "about": {
+          "title": "ABOUT_ME.TXT",
+          "file": "ABOUT_ME.TXT",
+          "status": "STATUS: ONLINE",
+          "level": "LVL 99 ENGINEER",
+          "ready": "READY",
+          "identity": "Professional Amin Beygi",
+          "role": "Senior Software Developer",
+          "biography": "I'm a backend-heavy full-stack engineer who loves turning complex business logic into clean, resilient, and ridiculously fast software. Whether I'm designing distributed services in <strong>C# .NET</strong>, <strong>Java (Spring Boot)</strong>, or <strong>Rust</strong>, or crafting snappy interfaces with <strong>Angular</strong> and <strong>React</strong>, I care deeply about architecture that scales without losing its soul.",
+          "metrics": {
+               "primaryFocus": {
+                    "label": "PRIMARY_FOCUS",
+                    "value": "Backend & Systems"
+               },
+               "frontendCraft": {
+                    "label": "FRONTEND_CRAFT",
+                    "value": "Angular / React"
+               },
+               "coffee": {
+                    "label": "COFFEE_INTAKE",
+                    "value": "∞ Cups / Day"
+               }
+          }
+     },
+     "career": {
+          "title": "CAREER_LOG",
+          "file": "EXPERIENCE.JSON",
+          "current": "CURRENT",
+          "previous": "PREVIOUS",
+          "experiences": {
+               "sepidz": {
+                    "position": "Software Developer / Web Developer",
+                    "period": "JUN 2024–PRESENT",
+                    "description": "Develops Sepidz and Sima accounting products, REST APIs, and scalable systems with SQL Server optimization, legacy refactoring, Clean Architecture, and DDD."
+               },
+               "iraniExpert": {
+                    "position": "Front-End Developer",
+                    "period": "DEC 2021–MAY 2024",
+                    "description": "Built websites, user panels, dashboards, and supporting APIs for financial and Forex products using modern frontend frameworks and SSG/SSR."
+               }
+          }
+     },
+     "arsenal": {
+          "title": "ARSENAL",
+          "file": "TECH_STACK_MATRIX",
+          "groups": {
+               "backend": "Backend & Systems",
+               "frontend": "Frontend",
+               "databases": "Databases"
+          }
+     },
+     "work": {
+          "title": "SELECTED_WORK",
+          "file": "CASE_STUDIES",
+          "sourceCode": "Source code for {{project}} on GitHub",
+          "github": "GitHub",
+          "projects": {
+               "vidly": {
+                    "number": "PROJECT_01",
+                    "name": "Vidly Practice API",
+                    "description": "REST API for a movie-rental application, using DDD to separate business rules and Jest with TDD for reliable endpoints."
+               },
+               "loomi": {
+                    "number": "PROJECT_02",
+                    "name": "Loomi",
+                    "description": "Desktop movie-library app in development. Its shell and frontend are in place; local scanning and metadata integration are planned."
+               }
+          }
+     },
+     "contact": {
+          "kicker": "05 // INITIATE_HANDSHAKE",
+          "title": "LET'S WORK TOGETHER",
+          "description": "Got a challenging backend architecture problem, a full-stack product idea, or want to geek out over Rust and cinema? Drop me a message.",
+          "copyright": "© {{year}} MY PORTFOLIO. Built with pixels & coffee.",
+          "konamiHint": "Press ↑↑↓↓←→←→BA",
+          "secretFanfare": "Play the secret fanfare"
+     }
 }
