@@ -24,6 +24,7 @@ export interface Experience {
   company: string
   position: string
   status: string
+  period: string
   description: string
   technologies: string[]
 }
@@ -45,20 +46,33 @@ export interface Project {
 
 export const experiences: Experience[] = [
   {
-    company: 'Sepidz Software Solutions',
-    position: 'Senior Software Developer',
+    company: 'Sepidz',
+    position: 'Software Developer / Web Developer',
     status: 'CURRENT',
+    period: 'JUN 2024–PRESENT',
     description:
-      'Leading core architecture and full-stack feature delivery for enterprise-grade applications. Designing high-throughput APIs, optimizing database queries, and mentoring engineers on clean code practices.',
-    technologies: ['.NET', 'Angular', 'SQL', 'MongoDB'],
+      'Develops Sepidz and Sima accounting products, REST APIs, and scalable systems with SQL Server optimization, legacy refactoring, Clean Architecture, and DDD.',
+    technologies: [
+      'React',
+      'Next.js',
+      'C#',
+      'ASP.NET Core',
+      'EF Core',
+      'SQL Server',
+      'Angular',
+      'Clean Architecture',
+      'DDD',
+      'Docker',
+    ],
   },
   {
     company: 'IraniExpert',
-    position: 'Software Developer',
+    position: 'Front-End Developer',
     status: 'PREVIOUS',
+    period: 'DEC 2021–MAY 2024',
     description:
-      'Engineered reliable backend services and responsive web interfaces. Built modular RESTful APIs, managed relational schemas, and delivered end-to-end business workflows.',
-    technologies: ['.NET', 'Angular', 'SQL'],
+      'Built websites, user panels, dashboards, and supporting APIs for financial and Forex products using modern frontend frameworks and SSG/SSR.',
+    technologies: ['Angular', '.NET', 'TypeScript', 'RxJS', 'SSG / SSR', 'Node.js', 'Express'],
   },
 ]
 
@@ -106,35 +120,27 @@ export const technologyGroups: TechnologyGroup[] = [
 export const projects: Project[] = [
   {
     number: 'PROJECT_01',
-    name: 'PulseOps Enterprise Core',
+    name: 'Vidly Practice API',
     description:
-      'High-availability microservice orchestrator built with .NET 8, SQL Server, and an Angular real-time operations dashboard.',
-    stack: ['.NET', 'Angular', 'SQL'],
-    repository: 'https://github.com',
+      'REST API for a movie-rental application, using DDD to separate business rules and Jest with TDD for reliable endpoints.',
+    stack: ['Node.js', 'Express', 'MongoDB', 'Pug', 'Joi', 'Jest', 'TDD', 'DDD'],
+    repository: 'https://github.com/beygiamin/vidly-practice-api',
   },
   {
     number: 'PROJECT_02',
-    name: 'ForgeDesk Telemetry',
+    name: 'Loomi',
     description:
-      'Lightweight cross-platform desktop system monitor powered by Rust + Tauri with a snappy React + TypeScript UI.',
-    stack: ['Rust', 'Tauri', 'React'],
-    repository: 'https://github.com',
-  },
-  {
-    number: 'PROJECT_03',
-    name: 'LedgerFlow Mesh',
-    description:
-      'Event-driven financial ledger engine engineered with Java, Spring Boot, Hibernate, and MongoDB for audit-grade reliability.',
-    stack: ['Java', 'Spring', 'MongoDB'],
-    repository: 'https://github.com',
+      'Desktop movie-library app in development. Its shell and frontend are in place; local scanning and metadata integration are planned.',
+    stack: ['React', 'Rust', 'Tauri', 'Vite'],
+    repository: 'https://github.com/beygiamin/Loomi',
   },
 ]
 
 export const socialLinks = [
-  { label: 'GitHub', href: 'https://github.com', icon: '↗', tone: 'github' },
-  { label: 'Telegram', href: 'https://t.me', icon: '✈', tone: 'telegram' },
-  { label: 'Instagram', href: 'https://instagram.com', icon: '◎', tone: 'instagram' },
-  { label: 'Letterboxd', href: 'https://letterboxd.com', icon: '▣', tone: 'letterboxd' },
+  { label: 'GitHub', href: 'https://github.com/beygiamin', tone: 'github' },
+  { label: 'Telegram', href: 'https://t.me/beygi_a', tone: 'telegram' },
+  { label: 'Instagram', href: 'https://www.instagram.com/beygi_a/', tone: 'instagram' },
+  { label: 'Letterboxd', href: 'https://boxd.it/7WykT', tone: 'letterboxd' },
 ] as const
 
 export const contactEmail = 'contact@developer.portfolio'

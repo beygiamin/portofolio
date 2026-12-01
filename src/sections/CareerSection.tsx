@@ -13,7 +13,7 @@ export function CareerSection() {
               <span className={`role-badge ${experience.status === 'CURRENT' ? 'role-current' : 'role-previous'}`}>
                 {experience.position}
               </span>
-              <span className="status-label">{experience.status}</span>
+              <span className="status-label">{experience.period}</span>
             </div>
             <h3>{experience.company}</h3>
             <p>{experience.description}</p>

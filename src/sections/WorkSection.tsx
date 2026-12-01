@@ -6,7 +6,7 @@ export function WorkSection() {
   return (
     <section className="section-panel" id="work">
       <SectionHeading number="04" title="SELECTED_WORK" file="CASE_STUDIES" />
-      <div className="card-grid card-grid-three">
+      <div className="card-grid card-grid-two">
         {projects.map((project) => (
           <article className="neo-card project-card" key={project.number}>
             <div>
