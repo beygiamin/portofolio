@@ -8,7 +8,8 @@
           "career": "02. CAREER",
           "arsenal": "03. ARSENAL",
           "work": "04. WORK",
-          "contact": "05. CONTACT"
+          "testimonials": "05. THOUGHTS",
+          "contact": "06. CONTACT"
      },
      "hero": {
           "introduction": "Introduction",
@@ -101,8 +102,25 @@
                }
           }
      },
+     "testimonials": {
+          "title": "GUESTBOOK",
+          "file": "VISITOR_NOTES",
+          "description": "Enjoyed the site? Leave a note. Submissions are reviewed before they appear here.",
+          "views": "VISITS",
+          "viewsUnavailable": "UNAVAILABLE",
+          "loading": "Loading notes…",
+          "loadError": "Could not load notes right now.",
+          "empty": "No notes yet. Be the first to leave one.",
+          "formTitle": "LEAVE A NOTE",
+          "name": "Your name",
+          "message": "Your thoughts",
+          "submit": "SEND FOR REVIEW",
+          "sending": "SENDING…",
+          "submitSuccess": "Thanks! Your note was sent for approval.",
+          "submitError": "Your note could not be sent. Please try again."
+     },
      "contact": {
-          "kicker": "05 // INITIATE_HANDSHAKE",
+          "kicker": "06 // INITIATE_HANDSHAKE",
           "title": "LET'S WORK TOGETHER",
           "description": "Got a challenging backend architecture problem, a full-stack product idea, or want to geek out over Rust and cinema? Drop me a message.",
           "copyright": "© {{year}} MY PORTFOLIO. Built with pixels & coffee.",

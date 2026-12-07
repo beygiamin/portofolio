@@ -7,3 +7,8 @@ services:
     dockerContext: .
     healthCheckPath: /api/health
     autoDeployTrigger: checksPass
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: TESTIMONIAL_ADMIN_TOKEN
+        sync: false

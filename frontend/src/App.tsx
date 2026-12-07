@@ -9,6 +9,7 @@ import { ArsenalSection } from './sections/ArsenalSection'
 import { CareerSection } from './sections/CareerSection'
 import { ContactSection } from './sections/ContactSection'
 import { HeroSection } from './sections/HeroSection'
+import { TestimonialsSection } from './sections/TestimonialsSection'
 import { WorkSection } from './sections/WorkSection'
 
 interface ConfettiPiece {
@@ -51,7 +52,9 @@ function App() {
   useKonamiCode(celebrate)
 
   useEffect(() => {
-    const sections = Array.from(document.querySelectorAll<HTMLElement>('#about, #career, #arsenal, #work, #contact'))
+    const sections = Array.from(
+      document.querySelectorAll<HTMLElement>('#about, #career, #arsenal, #work, #testimonials, #contact'),
+    )
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries
@@ -92,6 +95,7 @@ function App() {
           <CareerSection />
           <ArsenalSection />
           <WorkSection />
+          <TestimonialsSection />
           <ContactSection onCelebrate={celebrate} />
         </div>
       </div>

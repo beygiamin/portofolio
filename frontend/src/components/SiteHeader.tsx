@@ -8,6 +8,7 @@ const navigation = [
   { id: 'career', label: 'navigation.career' },
   { id: 'arsenal', label: 'navigation.arsenal' },
   { id: 'work', label: 'navigation.work' },
+  { id: 'testimonials', label: 'navigation.testimonials' },
   { id: 'contact', label: 'navigation.contact' },
 ] as const
 

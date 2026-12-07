@@ -1,4 +1,4 @@
-package com.systemdisturber.portfolio;
+package com.systemdisturber.portfolio.controller;
 
 import java.util.Map;
 
